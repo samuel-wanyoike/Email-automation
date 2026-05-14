@@ -1,0 +1,41 @@
+# Email Automation .gitignore
+# Files containing sensitive information or generated data
+
+# Sensitive configuration (contains Gmail app password)
+config.py
+
+# Data files
+*.csv
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
